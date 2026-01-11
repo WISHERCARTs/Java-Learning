@@ -1,0 +1,264 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Wallpaper",
+            "request": "launch",
+            "mainClass": "Wallpaper",
+            "projectName": "Week3"
+        },
+        {
+            "type": "java",
+            "name": "EmployeeManagementSystem",
+            "request": "launch",
+            "mainClass": "EmployeeManagementSystem",
+            "projectName": "EmployeeManagerSystem"
+        },
+        {
+            "type": "java",
+            "name": "PrimeCheck",
+            "request": "launch",
+            "mainClass": "PrimeCheck",
+            "projectName": "Quiz4"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Quiz4"
+        },
+        {
+            "type": "java",
+            "name": "ITDS121LabRecursion",
+            "request": "launch",
+            "mainClass": "ITDS121LabRecursion",
+            "projectName": "Week14"
+        },
+        {
+            "type": "java",
+            "name": "Main2",
+            "request": "launch",
+            "mainClass": "Main2",
+            "projectName": "Quiz3"
+        },
+        {
+            "type": "java",
+            "name": "JobApplication",
+            "request": "launch",
+            "mainClass": "JobApplication",
+            "projectName": "Week13"
+        },
+        {
+            "type": "java",
+            "name": "Course",
+            "request": "launch",
+            "mainClass": "Course",
+            "projectName": "Week13"
+        },
+        {
+            "type": "java",
+            "name": "StudentTester",
+            "request": "launch",
+            "mainClass": "StudentTester",
+            "projectName": "Week10"
+        },
+        {
+            "type": "java",
+            "name": "ddsddsds",
+            "request": "launch",
+            "mainClass": "dsdsdsd.ddsddsds",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "Score2",
+            "request": "launch",
+            "mainClass": "Score2",
+            "projectName": "Week9"
+        },
+        {
+            "type": "java",
+            "name": "ShapeTester",
+            "request": "launch",
+            "mainClass": "ShapeTester",
+            "projectName": "Week9"
+        },
+        {
+            "type": "java",
+            "name": "BankAcc",
+            "request": "launch",
+            "mainClass": "MidtermTest.MidtermTest.BankAcc",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "Student",
+            "request": "launch",
+            "mainClass": "MidtermTest.MidtermTest.Student",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "ShapeTester",
+            "request": "launch",
+            "mainClass": "Week9.ShapeTester",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "PokemonBattleGame",
+            "request": "launch",
+            "mainClass": "Week7.PokemonBattleGame",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Week7.Main",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "ShoppingCart",
+            "request": "launch",
+            "mainClass": "java_learn/Week7.ShoppingCart",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "a1",
+            "request": "launch",
+            "mainClass": "java_learn/MidtermTest.a1",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "ProductTester",
+            "request": "launch",
+            "mainClass": "java_learn/Week7.ProductTester",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "PokemonBattleGame",
+            "request": "launch",
+            "mainClass": "java_learn/Week7.PokemonBattleGame",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "Main1",
+            "request": "launch",
+            "mainClass": "Main1",
+            "projectName": "learn Java_a49a4777"
+        },
+        {
+            "type": "java",
+            "name": "SwingExample",
+            "request": "launch",
+            "mainClass": "SwingExample",
+            "projectName": "learn Java_a49a4777"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "learn Java_a49a4777"
+        },
+        {
+            "type": "java",
+            "name": "TicTacToeGame",
+            "request": "launch",
+            "mainClass": "java_learn/Week5.TicTacToeGame",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "DateTester",
+            "request": "launch",
+            "mainClass": "java_learn/Week6.DateTester",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "MyDate",
+            "request": "launch",
+            "mainClass": "java_learn/Week6.MyDate",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "q21",
+            "request": "launch",
+            "mainClass": "q21",
+            "projectName": "learn Java_a49a4777"
+        },
+        {
+            "type": "java",
+            "name": "q22",
+            "request": "launch",
+            "mainClass": "q22",
+            "projectName": "learn Java_a49a4777"
+        },
+        {
+            "type": "java",
+            "name": "q23",
+            "request": "launch",
+            "mainClass": "q23",
+            "projectName": "learn Java_a49a4777"
+        },
+        {
+            "type": "java",
+            "name": "q10",
+            "request": "launch",
+            "mainClass": "q10",
+            "projectName": "learn Java_a49a4777"
+        },
+        {
+            "type": "java",
+            "name": "q24",
+            "request": "launch",
+            "mainClass": "q24",
+            "projectName": "learn Java_a49a4777"
+        },
+        {
+            "type": "java",
+            "name": "BankTester",
+            "request": "launch",
+            "mainClass": "java_learn/Week5.BankTester",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "ChallengeLab2",
+            "request": "launch",
+            "mainClass": "java_learn/Week2.ChallengeLab2",
+            "projectName": "java_learn"
+        },
+        {
+            "type": "java",
+            "name": "TicTacToe",
+            "request": "launch",
+            "mainClass": "java_learn/Week5.TicTacToe",
+            "projectName": "java_learn"
+        },
+        {
+            "name": "Attach by com.sun.jdi.SharedMemoryListen",
+            "type": "jdk",
+            "request": "attach",
+            "listen": "true"
+        },
+        {
+            "type": "jdk",
+            "request": "launch",
+            "name": "Launch Java App"
+        }
+    ]
+}
